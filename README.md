@@ -1,6 +1,8 @@
-# MEAN Stack Application
+# TaxPal — Freelance Management System (MEAN Stack)
 
-A full-stack web application built with the MEAN stack (MongoDB, Express.js, Angular, Node.js).
+TaxPal is a full-stack Freelance Management System built using the MEAN stack (MongoDB, Express.js, Angular, and Node.js).  
+The platform helps freelancers manage client details, projects, invoices, payments, and finances efficiently.
+
 
 ## Project Structure
 
